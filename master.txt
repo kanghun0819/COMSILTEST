@@ -1,3 +1,4 @@
 #include <stdio.h>
 printf("hello master");
 printf("remaster");
+print("test);
